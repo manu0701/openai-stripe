@@ -1,0 +1,155 @@
+{
+    "designSystem": {
+        "name": "X-Team Corporate Design System",
+        "version": "1.0",
+        "description": "A bold, modern B2B design system featuring vibrant purple branding, clean layouts, and professional service-oriented components for technology consulting and software development companies"
+    },
+    "colorPalette": {
+        "primary": {
+            "brand": "#6C2BD9",
+            "brandLight": "#8B4EF2",
+            "brandDark": "#5620B0",
+            "description": "Vibrant purple as primary brand color"
+        },
+        "secondary": {
+            "accent": "#FF3D71",
+            "accentLight": "#FF6B9D",
+            "description": "Pink/red accent for emphasis"
+        },
+        "neutral": {
+            "black": "#000000",
+            "darkGray": "#1A1A1A",
+            "mediumGray": "#666666",
+            "lightGray": "#E5E5E5",
+            "background": "#FFFFFF",
+            "backgroundSecondary": "#F8F8F8",
+            "backgroundTertiary": "#F3F4FF",
+            "description": "Black for text, grays for supporting elements, off-white backgrounds"
+        },
+        "text": {
+            "primary": "#000000",
+            "secondary": "#4A4A4A",
+            "tertiary": "#666666",
+            "inverse": "#FFFFFF",
+            "link": "#6C2BD9"
+        },
+        "functional": {
+            "success": "#10B981",
+            "warning": "#F59E0B",
+            "error": "#EF4444",
+            "info": "#3B82F6"
+        }
+    },
+    "typography": {
+        "hierarchy": {
+            "display": {
+                "fontSize": "56px",
+                "fontWeight": "700",
+                "lineHeight": "1.1",
+                "letterSpacing": "-0.02em",
+                "description": "Hero headlines, maximum impact"
+            },
+            "h1": {
+                "fontSize": "40px",
+                "fontWeight": "700",
+                "lineHeight": "1.2",
+                "letterSpacing": "-0.01em",
+                "description": "Page titles"
+            },
+            "h2": {
+                "fontSize": "32px",
+                "fontWeight": "700",
+                "lineHeight": "1.25",
+                "letterSpacing": "-0.01em",
+                "description": "Section headers"
+            },
+            "h3": {
+                "fontSize": "24px",
+                "fontWeight": "600",
+                "lineHeight": "1.3",
+                "description": "Subsection titles"
+            },
+            "h4": {
+                "fontSize": "18px",
+                "fontWeight": "600",
+                "lineHeight": "1.4",
+                "description": "Card titles"
+            },
+            "body": {
+                "fontSize": "16px",
+                "fontWeight": "400",
+                "lineHeight": "1.6",
+                "description": "Main content text"
+            },
+            "bodySmall": {
+                "fontSize": "14px",
+                "fontWeight": "400",
+                "lineHeight": "1.5",
+                "description": "Secondary content"
+            },
+            "caption": {
+                "fontSize": "12px",
+                "fontWeight": "400",
+                "lineHeight": "1.5",
+                "description": "Metadata and small labels"
+            }
+        },
+        "fontFamily": {
+            "primary": "Inter, system-ui, -apple-system, sans-serif",
+            "style": "Clean, modern sans-serif with strong weight contrast",
+            "recommendations": [
+                "Inter",
+                "SF Pro Display",
+                "Montserrat",
+                "Work Sans"
+            ]
+        }
+    },
+    "layout": {
+        "structure": {
+            "maxWidth": "1440px",
+            "contentWidth": "1200px",
+            "containerPadding": {
+                "mobile": "20px",
+                "tablet": "40px",
+                "desktop": "60px"
+            },
+            "description": "Centered content with generous margins"
+        },
+        "grid": {
+            "columns": "12",
+            "gap": "24px",
+            "cardColumns": {
+                "mobile": "1",
+                "tablet": "2",
+                "desktop": "3"
+            }
+        },
+        "spacing": {
+            "scale": "8px",
+            "sections": "80px",
+            "components": "40px",
+            "elements": "16px",
+            "inline": "8px"
+        }
+    },
+    "effects": {
+        "shadows": {
+            "card": "0 2px 8px rgba(0, 0, 0, 0.04)",
+            "cardHover": "0 8px 24px rgba(0, 0, 0, 0.08)",
+            "button": "0 4px 12px rgba(108, 43, 217, 0.3)",
+            "modal": "0 8px 32px rgba(0, 0, 0, 0.12)"
+        },
+        "transitions": {
+            "default": "all 0.2s ease-out",
+            "hover": "all 0.3s cubic-bezier(0.4, 0, 0.2, 1)",
+            "transform": "transform 0.2s ease-out"
+        },
+        "borderRadius": {
+            "small": "6px",
+            "medium": "8px",
+            "large": "16px",
+            "pill": "24px"
+        }
+    }
+}

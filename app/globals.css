@@ -1,3 +1,4 @@
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&display=swap');
 @import "tailwindcss";
 
 :root {
@@ -6,10 +7,41 @@
 }
 
 @theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
-  --font-sans: var(--font-geist-sans);
-  --font-mono: var(--font-geist-mono);
+  --color-background: var(--color-neutral-background);
+  --color-foreground: var(--color-neutral-black);
+
+  /* Brand Colors */
+  --color-primary: var(--color-primary-brand);
+  --color-primary-light: var(--color-primary-brandLight);
+  --color-primary-dark: var(--color-primary-brandDark);
+  --color-secondary: var(--color-secondary-accent);
+
+  /* Neutral Colors */
+  --color-neutral-black: var(--color-neutral-black);
+  --color-neutral-dark: var(--color-neutral-darkGray);
+  --color-neutral-medium: var(--color-neutral-mediumGray);
+  --color-neutral-light: var(--color-neutral-lightGray);
+  --color-neutral-bg: var(--color-neutral-background);
+  --color-neutral-bg-secondary: var(--color-neutral-backgroundSecondary);
+
+  /* Fonts */
+  --font-sans: var(--font-primary);
+  --font-heading: var(--font-primary);
+
+  /* Spacing */
+  --spacing-section: var(--spacing-sections);
+  --spacing-component: var(--spacing-components);
+
+  /* Shadows */
+  --shadow-card: var(--shadow-card);
+  --shadow-card-hover: var(--shadow-cardHover);
+  --shadow-button: var(--shadow-button);
+
+  /* Radius */
+  --radius-sm: var(--radius-small);
+  --radius-md: var(--radius-medium);
+  --radius-lg: var(--radius-large);
+  --radius-pill: var(--radius-pill);
 }
 
 @media (prefers-color-scheme: dark) {
@@ -23,4 +55,13 @@ body {
   background: var(--background);
   color: var(--foreground);
   font-family: Arial, Helvetica, sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+button,
+a {
+  cursor: pointer;
 }
